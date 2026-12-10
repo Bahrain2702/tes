@@ -1,0 +1,8 @@
+<?php
+// Salin file ini menjadi config.php hanya jika ingin konfigurasi manual.
+// Pengaturan akun awal dibuat otomatis melalui admin.php.
+return [
+    'username' => 'admin',
+    'password_hash' => 'GANTI_DENGAN_HASH_PASSWORD',
+    'site_name' => 'RE:INK',
+];
